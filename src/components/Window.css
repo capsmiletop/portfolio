@@ -1,0 +1,98 @@
+.window {
+  position: absolute;
+  width: 600px;
+  min-height: 400px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.window-header {
+  height: 40px;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  cursor: move;
+  user-select: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.window-controls {
+  display: flex;
+  gap: 8px;
+  margin-right: 12px;
+}
+
+.window-control {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.window-control.close {
+  background: #ff5f57;
+}
+
+.window-control.close:hover {
+  background: #ff3b30;
+}
+
+.window-control.minimize {
+  background: #ffbd2e;
+}
+
+.window-control.minimize:hover {
+  background: #ff9500;
+}
+
+.window-control.maximize {
+  background: #28ca42;
+}
+
+.window-control.maximize:hover {
+  background: #28cd41;
+}
+
+.window-title {
+  flex: 1;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+}
+
+.window-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  color: #333;
+}
+
+.window-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.window-content::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.window-content::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+.window-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
